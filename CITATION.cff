@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: If you use this software, please cite it as below.
 title: "account-abstraction-batcher"
-abstract: "Compose ERC-4337-style user operations and visualize atomic batching overhead."
+abstract: "Static browser tool that packs chainId, creator and message lines into a SHA-256 hashed JSON envelope with the text as 0x hex calldata, and measures it against Solana's 4,096-byte v1 limit. It does not build ERC-4337 user operations. Runs locally."
 repository-code: "https://github.com/nirholas/account-abstraction-batcher"
-url: "https://three.ws"
+url: "https://nirholas.github.io/account-abstraction-batcher/"
 authors:
   - name: three.ws
     website: "https://three.ws"

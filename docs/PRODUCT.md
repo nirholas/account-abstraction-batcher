@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Compose ERC-4337-style user operations and visualize atomic batching overhead.
+Pack `chainId`, `creator` and `message` fields as `0x` hex of the text's UTF-8 bytes inside a hashed JSON envelope, and show how it sizes against the 4,096-byte Solana transaction v1 limit. It does not build ERC-4337 user operations.
 
 ## User flow
 
